@@ -101,4 +101,4 @@ diagnose sniffer packet any 'host 8.8.8.8 and icmp' 4 5
 
 ## 👨‍💻 Author
 **Jay Somwanshi** — Network & Cloud Security Engineer  
-🔗 [Main Portfolio](https://github.com)
+🔗 [Main Portfolio](https://github.com/jaysomwanshi)
